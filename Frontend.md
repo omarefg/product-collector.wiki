@@ -12,6 +12,10 @@
 
 * [Uber Maps](https://github.com/uber/react-map-gl)
 
+## Graficos
+
+* [Recharts](https://github.com/recharts/recharts)
+
 ## Benchmarking
 
 ### Trends Google
