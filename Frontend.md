@@ -8,13 +8,11 @@
 * Typescript
 * Storybook
 
-## Mapas
-
-* [Uber Maps](https://github.com/uber/react-map-gl)
-
-## Graficos
+## Libreria de Graficos y Mapas
 
 * [Recharts](https://github.com/recharts/recharts)
+* [Uber Maps](https://github.com/uber/react-map-gl)
+
 
 ## Benchmarking
 
